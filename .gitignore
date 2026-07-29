@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+jupyter_env/
+venv/
+.venv/
+
+# PyTorch checkpoints
+*.pth
+
+# Dataset
+train_features/
+test_features/
+
+# macOS
+.DS_Store
