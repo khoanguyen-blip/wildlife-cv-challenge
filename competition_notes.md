@@ -57,3 +57,4 @@ Therefore:
 - GroupKFold based on `site` should be used for validation.
 - A simple CNN baseline should be established before exploring more advanced approaches.
 - Future experiments may investigate domain generalization or meta-learning techniques once a reliable baseline has been established.
+
